@@ -1,0 +1,6 @@
+{
+  "name": "SIS Portal",
+  "description": "A comprehensive Student Information System Portal for students, teachers, and administrators to register courses, manage classes, record grades, and track academic metrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
